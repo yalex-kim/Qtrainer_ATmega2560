@@ -1,0 +1,21 @@
+# Build artifacts
+Debug/**/*.elf
+Debug/**/*.hex
+Debug/**/*.eep
+Debug/**/*.lss
+Debug/**/*.map
+Debug/**/*.srec
+Debug/**/*.o
+Debug/**/*.d
+Release/**/*.elf
+Release/**/*.hex
+Release/**/*.eep
+Release/**/*.lss
+Release/**/*.map
+Release/**/*.srec
+Release/**/*.o
+Release/**/*.d
+
+# Tool-specific directories
+.claude/
+.serena/
